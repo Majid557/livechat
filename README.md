@@ -1,0 +1,1 @@
+In this project i am using javascript with firebase database here is the live chat application in which you can understand how you can fetch your messages through  roomid  what is the process to send messages how they are sort but first you have to put your firebase configuration in api.js to run project 
